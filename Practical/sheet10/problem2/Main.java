@@ -1,0 +1,16 @@
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Shape[] shapes = new Shape[2];
+
+        shapes[0] = new Circle("Red", 5);
+        shapes[1] = new Rectangle("Blue", 4, 6);
+
+        for (int i = 0; i < shapes.length; i++) {
+            shapes[i].displayInfo();
+            System.out.println();
+        }
+    }
+}
